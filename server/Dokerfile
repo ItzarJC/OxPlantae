@@ -1,0 +1,16 @@
+FROM node:18
+
+# Crea directorio dentro del contenedor
+WORKDIR /app
+
+# Copia archivos del proyecto
+COPY package*.json ./
+RUN npm install
+
+COPY . .
+
+# Expone el puerto que usa tu app
+EXPOSE 3001
+
+# Comando para iniciar
+CMD ["node", "index.js"]

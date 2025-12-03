@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+.expo/
+.expo-shared/
+
+# Production
+build/
+dist/
+
+# Misc
+.DS_Store
+*.pem
+*.p12
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+
+# Archivos sensibles (ESPECIALMENTE ESTOS)
+server/firebase-key.json
+config/firebase.js
+config.js
+firebase-config.json
+google-services.json
+GoogleService-Info.plist
+
+# Copias de seguridad
+*.backup
+*.bak
+
+# Testing
+coverage/
+.nyc_output
+
+# Expo
+.expo/
+.expo-shared/
+expo-env.d.ts
+.local-secrets/
